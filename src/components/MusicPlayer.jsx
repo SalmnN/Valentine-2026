@@ -21,7 +21,7 @@ const MusicPlayer = () => {
   return (
     <div className="fixed bottom-4 right-4 z-50">
       <audio ref={audioRef} loop>
-        <source src="../../public/music/Best_Part.mp3" type="audio/mpeg" />
+        <source src="/music/Best_Part.mp3" type="audio/mpeg" />
         <source src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Erik_Satie_-_Gymnop%C3%A9die_No._1.ogg" type="audio/ogg" />
       </audio>
       
