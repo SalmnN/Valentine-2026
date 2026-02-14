@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-pink: #ffb7c5;
+  --dark-pink: #ff6b81;
+  --soft-purple: #e0ccff;
+  --white: #ffffff;
+  --text-color: #4a4a4a;
+  --bg-gradient: linear-gradient(135deg, #ffe6eb 0%, #e0ccff 100%);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-color);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: 'Dancing Script', cursive;
+  color: var(--dark-pink);
+  line-height: 1.2;
+}
+
+/* Custom Utilities if needed, though Tailwind works well */
+.btn {
+  @apply bg-[#ff6b81] text-white px-8 py-3 rounded-full text-lg shadow-lg hover:scale-110 hover:bg-[#ff4763] transition-all transform duration-300 font-poppins;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-hide {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
